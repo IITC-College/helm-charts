@@ -9,7 +9,7 @@ entries:
     name: nginx
     type: application
     urls:
-    - helm-charts/nginx-0.1.1.tgz
+    - nginx-0.1.1.tgz
     version: 0.1.1
   - apiVersion: v2
     appVersion: 1.27.0
