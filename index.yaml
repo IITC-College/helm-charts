@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.27.0
+    created: "2026-03-27T12:44:20.7603874+03:00"
+    description: A Helm chart for deploying Nginx to Kubernetes
+    digest: 77a502745ecb116cae1fffeb082492f875a739bad0d4a6f19c5e69c4978bd575
+    name: nginx
+    type: application
+    urls:
+    - helm-charts/nginx-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
+    appVersion: 1.27.0
+    created: "2026-03-27T12:44:20.7553884+03:00"
+    description: A Helm chart for deploying Nginx to Kubernetes
+    digest: 77aa3c74ad462c8d610ea11d0d85c3531aaa720f3f297e1bea79050c4e9e9047
+    name: nginx
+    type: application
+    urls:
+    - nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-27T12:44:20.7473884+03:00"
